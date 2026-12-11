@@ -4,12 +4,15 @@
 [![licence: Apache-2.0](https://img.shields.io/badge/licence-Apache--2.0-blue.svg)](LICENSE)
 ![python 3.9-3.14](https://img.shields.io/badge/python-3.9--3.14-blue.svg)
 [![model on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97-model-yellow.svg)](https://huggingface.co/greasebird/shrike)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BevinV/shrike/blob/main/notebooks/demo.ipynb)
 
 Put strikethrough and underline back into any PDF parser's Markdown. One 820 KB model file that runs on a CPU, with no GPU and no ML framework.
 
 Most PDF-to-Markdown tools drop strikethrough and underline. In a redlined contract or a bill, a deleted clause then reads as if it were still in force. shrike reads the PDF itself, finds the marked words, and writes `~~struck~~` and `<u>underlined</u>` into the Markdown or HTML your parser already produced. It leaves the parser's text alone.
 
 ![A Washington bill page, the plain Markdown a parser produces, and the same Markdown after shrike](docs/example.png)
+
+**Try it without installing anything:** [open the demo in Google Colab](https://colab.research.google.com/github/BevinV/shrike/blob/main/notebooks/demo.ipynb). It runs on a sample bill, or you can upload your own PDF.
 
 ## Results at a glance
 

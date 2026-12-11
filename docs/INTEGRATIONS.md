@@ -2,6 +2,8 @@
 
 shrike runs after your parser. It reads the same PDF, finds the struck and underlined words, and adds `~~struck~~` and `<u>underlined</u>` to what the parser produced. Your parser's text is not changed.
 
+To try it first without installing anything, use the [Colab demo](https://colab.research.google.com/github/BevinV/shrike/blob/main/notebooks/demo.ipynb).
+
 Each recipe below was run on a Washington State bill with the version shown. The marks come out the same whichever parser produced the text.
 
 ## Docling (tested with 2.68)

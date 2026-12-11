@@ -63,6 +63,8 @@ Put strikethrough and underline back into any PDF parser's Markdown. This is the
 
 ![A Washington bill page, the plain Markdown a parser produces, and the same Markdown after shrike](https://huggingface.co/greasebird/shrike/resolve/main/example.png)
 
+**Try it:** [demo notebook in Google Colab](https://colab.research.google.com/github/BevinV/shrike/blob/main/notebooks/demo.ipynb). Nothing to install.
+
 ## Use
 
 The model file ships inside the package, so there is nothing to download separately.
