@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/BevinV/shrike/actions/workflows/tests.yml/badge.svg)](https://github.com/BevinV/shrike/actions/workflows/tests.yml)
 [![licence: Apache-2.0](https://img.shields.io/badge/licence-Apache--2.0-blue.svg)](LICENSE)
-![python 3.9-3.13](https://img.shields.io/badge/python-3.9--3.13-blue.svg)
+![python 3.9-3.14](https://img.shields.io/badge/python-3.9--3.14-blue.svg)
 [![model on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97-model-yellow.svg)](https://huggingface.co/greasebird/shrike)
 
 Put strikethrough and underline back into any PDF parser's Markdown. One 820 KB model file that runs on a CPU, with no GPU and no ML framework.
