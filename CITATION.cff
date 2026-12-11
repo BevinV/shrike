@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use shrike, please cite it as below."
+title: "shrike: strikethrough and underline detection for PDF parsers"
+type: software
+authors:
+  - name: "Bevin V"
+version: 0.2.0
+date-released: 2026-12-11
+license: Apache-2.0
+repository-code: "https://github.com/BevinV/shrike"
+url: "https://huggingface.co/greasebird/shrike"
+keywords:
+  - pdf
+  - strikethrough
+  - underline
+  - document parsing

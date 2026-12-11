@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shrike-pdf"
+version = "0.2.0"
+description = "Find struck-through and underlined words in PDFs (born-digital and scanned) on CPU, and mark them in any parser's Markdown"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.9"
+dependencies = ["pypdfium2>=4.20"]
+keywords = ["pdf", "strikethrough", "underline", "redline", "document-parsing", "markdown"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Text Processing",
+]
+
+[project.optional-dependencies]
+scan = ["numpy", "opencv-python-headless", "pytesseract", "pillow"]
+train = ["numpy", "lightgbm", "playwright"]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/BevinV/shrike"
+Model = "https://huggingface.co/greasebird/shrike"
+Changelog = "https://github.com/BevinV/shrike/blob/main/CHANGELOG.md"
+
+[project.scripts]
+shrike = "shrike.cli:main"
+
+[tool.setuptools]
+packages = ["shrike"]
+
+[tool.setuptools.package-data]
+shrike = ["models/*.json", "data/*.gz"]
